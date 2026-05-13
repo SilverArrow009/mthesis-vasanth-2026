@@ -1,0 +1,7 @@
+[submodule "gem5-cmac"]
+	path = gem5-cmac
+	url = git@github.com:SilverArrow009/gem5-cmac.git
+[submodule "rcs-cpp"]
+	path = rcs-cpp
+	url = git@github.com:SilverArrow009/rcs-cpp.git
+	branch = rcs-cpp-riscv
